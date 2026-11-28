@@ -28,7 +28,7 @@ jobs:
           enable-cache: false
       - name: Install pio
         run: |
-          uv pip install --system pioarduino==6.2.0
+          uv pip install --system pioarduino
       - name: Build example
         run: |
           pio run
